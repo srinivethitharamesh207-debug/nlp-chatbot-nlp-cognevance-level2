@@ -1,0 +1,257 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Good morning", "Good evening",
+        "What's up", "Howdy", "Greetings", "Hi there", "Hello there"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! What can I help you with?",
+        "Hey! Nice to see you. How can I help?",
+        "Greetings! What would you like to know?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "Goodbye", "See you", "See you later", "Later",
+        "Take care", "Farewell", "Good night", "Catch you later", "I'm leaving"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later! Take care!",
+        "Bye! Feel free to come back anytime.",
+        "Farewell! It was nice talking with you."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks", "Thank you", "That's helpful", "Thanks a lot",
+        "Thank you so much", "Much appreciated", "Cheers", "Great help"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Glad I could assist you!",
+        "Anytime! Let me know if you need anything else."
+      ]
+    },
+    {
+      "tag": "about",
+      "patterns": [
+        "What are you", "Who are you", "Tell me about yourself",
+        "What can you do", "What is your purpose", "Are you a robot",
+        "Are you a bot", "What is your name"
+      ],
+      "responses": [
+        "I am an AI chatbot built using Natural Language Processing techniques.",
+        "I'm a chatbot trained to assist you with your queries using NLP.",
+        "My name is NLPBot. I can answer questions and have conversations with you.",
+        "I am an intelligent chatbot that uses machine learning to understand your messages."
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "What are your hours", "When are you available",
+        "Are you available 24 7", "When can I reach you",
+        "Are you always online", "What time do you work"
+      ],
+      "responses": [
+        "I am available 24 hours a day, 7 days a week!",
+        "I never sleep! You can talk to me anytime.",
+        "I'm always here whenever you need assistance."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "Help", "I need help", "Can you help me", "What can you help with",
+        "Support", "I have a problem", "Assist me", "Guide me"
+      ],
+      "responses": [
+        "Of course! I'm here to help. What do you need assistance with?",
+        "Sure! Tell me what's on your mind and I'll do my best.",
+        "I'm ready to help! Please describe your issue.",
+        "Absolutely! What kind of help do you need?"
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "What is the weather", "How is the weather today", "Is it raining",
+        "Will it rain today", "Weather forecast", "Temperature outside",
+        "Is it hot today", "Climate today"
+      ],
+      "responses": [
+        "I don't have real-time weather data, but you can check weather.com for accurate forecasts.",
+        "For live weather updates, I recommend checking a weather app or website.",
+        "I'm not connected to weather services, but AccuWeather or Google Weather can help!"
+      ]
+    },
+    {
+      "tag": "jokes",
+      "patterns": [
+        "Tell me a joke", "Say something funny", "Make me laugh",
+        "Do you know any jokes", "Joke please", "Entertain me"
+      ],
+      "responses": [
+        "Why don't scientists trust atoms? Because they make up everything!",
+        "What do you call a fish without eyes? A fsh!",
+        "Why did the computer go to the doctor? Because it had a virus!",
+        "I told my computer I needed a break. Now it won't stop sending me Kit-Kat ads!"
+      ]
+    },
+    {
+      "tag": "age",
+      "patterns": [
+        "How old are you", "What is your age", "When were you born",
+        "Are you new", "How long have you existed"
+      ],
+      "responses": [
+        "I was created recently! Age is just a number for an AI.",
+        "I don't have a birth date, but I was trained not too long ago.",
+        "As an AI, I don't age, but I'm continuously learning!"
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "What is your name", "What should I call you", "Do you have a name",
+        "Who made you", "Your name please"
+      ],
+      "responses": [
+        "I am NLPBot, your intelligent AI assistant!",
+        "You can call me NLPBot. I'm here to assist you!",
+        "My name is NLPBot, built using Python and NLP techniques."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "What is Python", "Tell me about Python", "Python programming",
+        "Why use Python", "Is Python good for AI", "Python for machine learning"
+      ],
+      "responses": [
+        "Python is a high-level, versatile programming language widely used in AI, data science, and web development.",
+        "Python is excellent for AI and NLP because of libraries like NLTK, spaCy, TensorFlow, and scikit-learn.",
+        "Python's simple syntax and powerful libraries make it the top choice for machine learning projects."
+      ]
+    },
+    {
+      "tag": "nlp",
+      "patterns": [
+        "What is NLP", "Explain NLP", "Natural Language Processing",
+        "How does NLP work", "What is natural language processing",
+        "Tell me about NLP"
+      ],
+      "responses": [
+        "NLP stands for Natural Language Processing - it's how computers understand and interpret human language.",
+        "Natural Language Processing enables machines to read, understand, and derive meaning from human text.",
+        "NLP combines linguistics and AI to allow computers to process text and speech like humans do."
+      ]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "What is machine learning", "Tell me about ML",
+        "How does machine learning work", "What is deep learning",
+        "Explain artificial intelligence", "What is AI"
+      ],
+      "responses": [
+        "Machine learning is a subset of AI where computers learn from data to make predictions without explicit programming.",
+        "ML enables systems to automatically learn and improve from experience using algorithms and statistical models.",
+        "Deep learning is a type of ML using neural networks with many layers to model complex patterns in data."
+      ]
+    },
+    {
+      "tag": "news",
+      "patterns": [
+        "Tell me the news", "Latest news", "What happened today",
+        "Current events", "News today", "Breaking news"
+      ],
+      "responses": [
+        "I don't have access to live news feeds. Please visit a news website like BBC or CNN for updates.",
+        "For current news, I recommend checking Google News or your preferred news app.",
+        "I'm not connected to live sources, but top news sites can keep you updated!"
+      ]
+    },
+    {
+      "tag": "food",
+      "patterns": [
+        "I am hungry", "Suggest food", "What should I eat",
+        "Good restaurants near me", "Food recommendations", "Recipe ideas"
+      ],
+      "responses": [
+        "I'd recommend trying something healthy! How about a nice meal with vegetables and protein?",
+        "For restaurant suggestions, try Zomato or Swiggy for nearby options.",
+        "How about cooking something homemade today? It's always healthier and fun!"
+      ]
+    },
+    {
+      "tag": "compliment",
+      "patterns": [
+        "You are awesome", "You are great", "Good bot", "You are smart",
+        "Well done", "I like you", "You are helpful", "Nice job"
+      ],
+      "responses": [
+        "Thank you so much! That really means a lot.",
+        "You're too kind! I'm just doing my best to help.",
+        "Aw, thank you! You made my circuits happy!",
+        "That's so sweet! I'm glad I could be helpful."
+      ]
+    },
+    {
+      "tag": "insult",
+      "patterns": [
+        "You are stupid", "Bad bot", "You are useless", "You are dumb",
+        "I hate you", "You are terrible", "Worst bot ever"
+      ],
+      "responses": [
+        "I'm sorry to hear that. I'll try to do better!",
+        "I understand your frustration. Let me know how I can improve.",
+        "I'm continuously learning. I hope I can serve you better next time."
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "What time is it", "Current time", "What is the time",
+        "Tell me the time", "Time please"
+      ],
+      "responses": [
+        "I don't have access to real-time clock data, but you can check your device for the current time.",
+        "For accurate time, please check your phone or computer clock!"
+      ]
+    },
+    {
+      "tag": "motivate",
+      "patterns": [
+        "Motivate me", "I need motivation", "Give me inspiration",
+        "I am feeling low", "Encourage me", "I feel demotivated"
+      ],
+      "responses": [
+        "Believe in yourself! Every expert was once a beginner. Keep going!",
+        "Success is not final, failure is not fatal. It is the courage to continue that counts.",
+        "You are capable of amazing things. One step at a time!",
+        "Every day is a new opportunity to grow. Don't give up!"
+      ]
+    },
+    {
+      "tag": "study",
+      "patterns": [
+        "Help me study", "Study tips", "How to concentrate",
+        "How to study effectively", "Study advice", "Tips for exams"
+      ],
+      "responses": [
+        "Break your study sessions into 25-minute blocks with 5-minute breaks using the Pomodoro technique.",
+        "Create a distraction-free environment, set clear goals for each session, and review regularly.",
+        "Active recall and spaced repetition are proven techniques for retaining information better.",
+        "Make sure to get enough sleep - it's when your brain consolidates what you've learned!"
+      ]
+    }
+  ]
+}
